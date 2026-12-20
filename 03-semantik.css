@@ -1,0 +1,13 @@
+/* Pola di dalam 03-semantik.css */
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+article {
+  background-color: #ffffff;
+  border: 1px solid #cfd8dc;
+  border-radius: 8px;
+  padding: 16px 20px;
+}

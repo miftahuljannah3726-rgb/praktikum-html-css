@@ -1,0 +1,14 @@
+/* Tambahkan input[type="tel"] supaya lebarnya ikut penuh seperti NIM/Email */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+}
+
+/* Tanpa spasi antara button dan [type="reset"] */
+button[type="reset"] {
+  background-color: #666666;
+}

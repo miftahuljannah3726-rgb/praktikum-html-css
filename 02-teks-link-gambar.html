@@ -1,0 +1,28 @@
+<style>
+  body {
+    max-width: 800px;
+    margin: 40px auto;
+  }
+  a:hover {
+    background-color: #e6f4ea;
+  }
+</style>
+
+<!-- Di dalam <body>: beri id pada heading, lalu panggil pakai tanda # -->
+<h1 id="atas">Bunga Matahari</h1>
+<p>Lompat ke <a href="#bagian-gambar">Bagian Gambar</a></p>
+
+<!-- Link eksternal (tab baru) vs link relatif (folder sama) -->
+<a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN</a>
+<a href="01-struktur-dasar.html">Praktikum 1</a>
+
+<!-- Bagian gambar + ukuran wajib 800x450 -->
+<h2 id="bagian-gambar">Gambar pada Halaman</h2>
+<figure>
+  <img src="https://picsum.photos/seed/htmlcss/800/450"
+       alt="Ilustrasi gambar contoh" width="800" height="450">
+  <figcaption>Keterangan gambar di bawah foto.</figcaption>
+</figure>
+
+<!-- Link jangkar ke-2 untuk balik ke atas -->
+<p><a href="#atas">Kembali ke Atas</a></p>

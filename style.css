@@ -1,0 +1,19 @@
+/* Pola di dalam style.css */
+.container {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #cfd8dc;
+  border-radius: 8px;
+  padding: 16px 20px;
+  flex: 1 1 260px;
+}
+
+.card.highlight {
+  border-top: 4px solid #14532d;
+  background-color: #f0fdf4; /* ganti warna sesuai eksperimenmu */
+}
